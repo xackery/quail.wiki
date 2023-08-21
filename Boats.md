@@ -1,0 +1,3 @@
+- Make the NPC model above 0,0,0 in blender, as the model will have collision, this is a sensitive option
+- Ensure the racemask of 1 is enabled for player controlled boats, or 3 for ships
+- Ensure the server identifies the new race as a boat, this is in mob.cpp under IsBoat (TODO: change to variable)
