@@ -12,6 +12,7 @@ in zones database there are fields: (TODO: link https://docs.eqemu.io/schema/zon
 - fog_blue: 0 to 255, RGB color of fog 
 - fog_red: 0 to 255, RGB color of fog
 - fog_green: 0 to 255, RGB color of fog
+- skylock: makes pop skies look correct on older clients (verify?)
 
 sky.ini has fields that impact skies
 
