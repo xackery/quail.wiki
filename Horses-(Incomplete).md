@@ -1,4 +1,4 @@
-Horses are a buff that cause the player's model to mount a bone.
+Horses are a buff that cause the player's model to mount a model using a bone.
 
 Steps to add a custom horse:
 - Ensure luclin models are enabled
