@@ -7,4 +7,5 @@ Steps to add a custom horse:
 - (unconfirmed) Use eq-core-dll's isMount flag to inject new race ID as IsAMount check
 - race masks do not matter
 - Horses are server side dictated, there's a horses database. The race, gender, and texture are described there, and they are correlated by horses.filename  is matched up to spells_new.teleport_zone, also effectid1 should be 113 for SE_SummonHorse
-- There's a zone cache for summoned horses, so once you summon a horse in a zone, you need to change zones (and let the old zone shut down) in order for the cache to be flushed. There's no reload method at this time.
+- There's a zone cache for summoned horses, so once you summon a horse in a zone, you need to change zones (and let the old zone shut down if you plan to re-enter) in order for the cache to be flushed. There's no reload method at this time.
+- Ensure the race is either in globalload_char or the zone's race list
